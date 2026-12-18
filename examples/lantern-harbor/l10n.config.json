@@ -1,0 +1,34 @@
+{
+  "source_locale": "en",
+  "locales": ["ja", "ko", "de"],
+  "key_mode": "id",
+  "format": "flat-json",
+  "files": "locales/{locale}.json",
+  "glossary": "glossary.csv",
+  "context": "context.csv",
+  "placeholders": ["brace"],
+  "tags": ["angle"],
+  "plural_suffixes": true,
+  "samples": {"name": "Wilhelmina", "count": "99999", "cost": "99999"},
+  "fonts": {"ja": {"chars": ["fonts/ja-atlas.txt"]}},
+  "style": {
+    "*": "Keep it short and warm. No slang, no emoji.",
+    "ja": "Buttons and item names: noun phrases. System messages: です・ます.",
+    "ko": "Buttons and item names: noun phrases. System messages: 합니다 style.",
+    "de": "Informal du. Buttons use the infinitive."
+  },
+  "voices": {
+    "Orla": {"*": "Old lighthouse keeper. Dry, few words, kind underneath.", "ja": "Plain form, no です・ます.", "ko": "반말, 짧게.", "de": "Says du, drops small words."}
+  },
+  "allow": [
+    {"check": "untranslated", "key": "^menu\\.wiki$", "reason": "the word is the same in German"}
+  ],
+  "extract": [
+    {
+      "include": ["src/**/*.cs"],
+      "lexer": "csharp",
+      "calls": ["L\\.T", "L\\.F", "L\\.Plural"],
+      "ignore_calls": ["Debug\\.\\w+"]
+    }
+  ]
+}

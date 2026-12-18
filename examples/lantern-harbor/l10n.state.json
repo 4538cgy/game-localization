@@ -1,0 +1,92 @@
+{
+ "_": "Source text each translation was made from. Written by l10n.py; commit it.",
+ "texts": {
+  "10e738c82c8c": "Fog Bell",
+  "1aa24f8e679f": "{name}, is it? I will forget that twice.",
+  "1e2500ff01c9": "{count} ship\n{count} ships",
+  "31fbef162594": "Continue",
+  "4317a99a9cea": "Lens",
+  "492e6470ddc3": "{cost} coins",
+  "63ec69fde300": "Wiki",
+  "64e3cb0e4960": "Buy",
+  "68608dde2dde": "{cost} coins were returned.",
+  "74a883a037bc": "Settings",
+  "7e52ab5a2173": "You came. Good. The lamp will not wait for manners.",
+  "845767936d38": "Nothing left today.\nCome back at dawn.",
+  "8891c0d98d56": "Burns for <b>{hours}</b> hours, even in rain.",
+  "8f6576fe8caf": "Refunds follow the rules of the store you bought from.",
+  "95306bf15b90": "Keep the light on. Bring every ship home.",
+  "9abdc366da05": "Night {n}",
+  "9f76f6dacfde": "Light the lamp",
+  "d106c3a3d4a5": "Ember Oil",
+  "e4bb9f1ece9a": "Start",
+  "fa4674d7a99f": "Storm by midnight. Fill the Ember Oil and keep the Fog Bell ringing."
+ },
+ "seen": {
+  "de": {
+   "main": {
+    "hud.night": "9abdc366da05",
+    "hud.ships_one": "1e2500ff01c9",
+    "hud.ships_other": "1e2500ff01c9",
+    "item.bell.name": "10e738c82c8c",
+    "item.lens.name": "4317a99a9cea",
+    "item.oil.desc": "8891c0d98d56",
+    "item.oil.name": "d106c3a3d4a5",
+    "legal.refund": "8f6576fe8caf",
+    "menu.continue": "31fbef162594",
+    "menu.settings": "74a883a037bc",
+    "menu.start": "9f76f6dacfde",
+    "menu.wiki": "63ec69fde300",
+    "shop.buy": "64e3cb0e4960",
+    "shop.empty": "845767936d38",
+    "shop.price": "492e6470ddc3",
+    "shop.refund_done": "68608dde2dde",
+    "store.tagline": "95306bf15b90",
+    "story.orla.hello": "7e52ab5a2173",
+    "story.orla.name": "1aa24f8e679f",
+    "story.orla.storm": "fa4674d7a99f"
+   }
+  },
+  "ja": {
+   "main": {
+    "hud.night": "9abdc366da05",
+    "hud.ships_other": "1e2500ff01c9",
+    "item.lens.name": "4317a99a9cea",
+    "item.oil.desc": "8891c0d98d56",
+    "item.oil.name": "d106c3a3d4a5",
+    "menu.continue": "31fbef162594",
+    "menu.settings": "74a883a037bc",
+    "menu.start": "e4bb9f1ece9a",
+    "menu.wiki": "63ec69fde300",
+    "shop.buy": "64e3cb0e4960",
+    "shop.empty": "845767936d38",
+    "shop.price": "492e6470ddc3",
+    "store.tagline": "95306bf15b90",
+    "story.orla.hello": "7e52ab5a2173"
+   }
+  },
+  "ko": {
+   "main": {
+    "hud.night": "9abdc366da05",
+    "hud.ships_other": "1e2500ff01c9",
+    "item.bell.name": "10e738c82c8c",
+    "item.lens.name": "4317a99a9cea",
+    "item.oil.desc": "8891c0d98d56",
+    "item.oil.name": "d106c3a3d4a5",
+    "legal.refund": "8f6576fe8caf",
+    "menu.continue": "31fbef162594",
+    "menu.settings": "74a883a037bc",
+    "menu.start": "9f76f6dacfde",
+    "menu.wiki": "63ec69fde300",
+    "shop.buy": "64e3cb0e4960",
+    "shop.empty": "845767936d38",
+    "shop.price": "492e6470ddc3",
+    "shop.refund_done": "68608dde2dde",
+    "store.tagline": "95306bf15b90",
+    "story.orla.hello": "7e52ab5a2173",
+    "story.orla.name": "1aa24f8e679f",
+    "story.orla.storm": "fa4674d7a99f"
+   }
+  }
+ }
+}

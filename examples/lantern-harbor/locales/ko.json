@@ -1,0 +1,21 @@
+{
+  "menu.start": "등불 켜기",
+  "menu.continue": "이어하기",
+  "menu.settings": "설정",
+  "menu.wiki": "위키",
+  "shop.buy": "구매",
+  "shop.price": "동전 {cost}개",
+  "shop.empty": "오늘은 다 팔렸습니다.\n새벽에 다시 오세요.",
+  "shop.refund_done": "동전 {cost}개를 돌려받았습니다.",
+  "item.oil.name": "잔불 기름",
+  "item.oil.desc": "비가 와도 <b>{hours}</b>시간 동안 탑니다.",
+  "item.lens.name": "렌즈",
+  "item.bell.name": "안개 종",
+  "hud.ships_other": "배 {count}척",
+  "hud.night": "{n}번째 밤",
+  "story.orla.hello": "왔구나. 됐다. 등불은 인사치레를 기다려 주지 않아.",
+  "story.orla.storm": "자정이면 폭풍이다. 잔불 기름 채우고 안개 종은 계속 울려.",
+  "story.orla.name": "{name}, 맞나? 두 번은 잊어버릴 거다.",
+  "store.tagline": "불빛을 지켜라. 모든 배를 집으로.",
+  "legal.refund": "환불은 구매한 스토어의 규정을 따릅니다."
+}

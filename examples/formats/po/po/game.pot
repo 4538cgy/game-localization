@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. Button on the title screen
+#: src/title.c:12
+msgid "Brew a potion"
+msgstr ""
+
+#. The place, not the verb
+#: src/map.c:30
+msgctxt "place"
+msgid "Still"
+msgstr ""
+
+#: src/bag.c:8
+#, c-format
+msgid "%d herb"
+msgid_plural "%d herbs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/bag.c:20
+msgid "The kettle is empty."
+msgstr ""

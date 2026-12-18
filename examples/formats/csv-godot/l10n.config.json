@@ -1,0 +1,19 @@
+{
+  "_": "Godot 4: one CSV, one column per language, BBCode in RichTextLabel.",
+  "source_locale": "en",
+  "locales": ["fr", "ko"],
+  "format": "csv",
+  "format_options": {"key_column": "keys", "note_column": "_notes"},
+  "files": "localization/strings.csv",
+  "placeholders": ["brace", "printf"],
+  "tags": ["bbcode"],
+  "extract": [
+    {"include": ["**/*.gd"], "lexer": "gdscript", "calls": ["tr"], "ignore_calls": ["print"]},
+    {
+      "include": ["**/*.tscn"],
+      "key_patterns": ["^(?:text|tooltip_text) = \"([A-Z][A-Z0-9_]+)\"$"],
+      "text_patterns": ["^(?:text|tooltip_text) = \"((?![A-Z][A-Z0-9_]+\"$)(?:[^\"\\\\]|\\\\.)+)\"$"],
+      "text_pattern": "\\w"
+    }
+  ]
+}

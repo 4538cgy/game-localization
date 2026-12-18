@@ -1,0 +1,26 @@
+{
+  "source": "Unicode CLDR 43.1 cardinal rules, sampled for 0-200, 1000 and 1000000. Values are example numbers. Optional categories are used only for fractions or very large numbers.",
+  "groups": [
+    {"locales":["af","az","bg","da","de","el","en","et","eu","fi","gl","hu","ka","kk","ky","ml","mn","mr","nb","ne","nl","sq","sv","sw","ta","te","tr","ur","uz"],"required":{"one":[1],"other":[0,2,3,4,5,6]},"optional":[]},
+    {"locales":["am","bn","fa","gu","hi","hy","kn","pa","si","zu"],"required":{"one":[0,1],"other":[2,3,4,5,6,7]},"optional":[]},
+    {"locales":["ar"],"required":{"zero":[0],"one":[1],"two":[2],"few":[3,4,5,6,7,8],"many":[11,12,13,14,15,16],"other":[100,101,102,200,1000,1000000]},"optional":[]},
+    {"locales":["be","ru","uk"],"required":{"one":[1,21,31,41,51,61],"few":[2,3,4,22,23,24],"many":[0,5,6,7,8,9]},"optional":["other"]},
+    {"locales":["bs","hr","sr"],"required":{"one":[1,21,31,41,51,61],"few":[2,3,4,22,23,24],"other":[0,5,6,7,8,9]},"optional":[]},
+    {"locales":["ca","es","it"],"required":{"one":[1],"other":[0,2,3,4,5,6]},"optional":["many"]},
+    {"locales":["cs","sk"],"required":{"one":[1],"few":[2,3,4],"other":[0,5,6,7,8,9]},"optional":["many"]},
+    {"locales":["cy"],"required":{"zero":[0],"one":[1],"two":[2],"few":[3],"many":[6],"other":[4,5,7,8,9,10]},"optional":[]},
+    {"locales":["fil"],"required":{"one":[0,1,2,3,5,7],"other":[4,6,9,14,16,19]},"optional":[]},
+    {"locales":["fr","pt"],"required":{"one":[0,1],"other":[2,3,4,5,6,7]},"optional":["many"]},
+    {"locales":["ga"],"required":{"one":[1],"two":[2],"few":[3,4,5,6],"many":[7,8,9,10],"other":[0,11,12,13,14,15]},"optional":[]},
+    {"locales":["gd"],"required":{"one":[1,11],"two":[2,12],"few":[3,4,5,6,7,8],"other":[0,20,21,22,23,24]},"optional":[]},
+    {"locales":["he"],"required":{"one":[1],"two":[2],"other":[0,3,4,5,6,7]},"optional":[]},
+    {"locales":["id","ja","km","ko","lo","ms","my","th","vi","zh"],"required":{"other":[0,1,2,3,4,5]},"optional":[]},
+    {"locales":["is","mk"],"required":{"one":[1,21,31,41,51,61],"other":[0,2,3,4,5,6]},"optional":[]},
+    {"locales":["lt"],"required":{"one":[1,21,31,41,51,61],"few":[2,3,4,5,6,7],"other":[0,10,11,12,13,14]},"optional":["many"]},
+    {"locales":["lv"],"required":{"zero":[0,10,11,12,13,14],"one":[1,21,31,41,51,61],"other":[2,3,4,5,6,7]},"optional":[]},
+    {"locales":["mt"],"required":{"one":[1],"two":[2],"few":[0,3,4,5,6,7],"many":[11,12,13,14,15,16],"other":[20,21,22,23,24,25]},"optional":[]},
+    {"locales":["pl"],"required":{"one":[1],"few":[2,3,4,22,23,24],"many":[0,5,6,7,8,9]},"optional":["other"]},
+    {"locales":["ro"],"required":{"one":[1],"few":[0,2,3,4,5,6],"other":[20,21,22,23,24,25]},"optional":[]},
+    {"locales":["sl"],"required":{"one":[1,101],"two":[2,102],"few":[3,4,103,104],"other":[0,5,6,7,8,9]},"optional":[]}
+  ]
+}

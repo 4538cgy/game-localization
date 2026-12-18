@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[node name="Start" type="Button"]
+text = "DIG_START"
+
+[node name="Quit" type="Button"]
+text = "Quit"

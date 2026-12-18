@@ -1,0 +1,32 @@
+{
+  "_": "Godot 4 with a CSV translation file: first column 'keys', then one column per language.",
+  "source_locale": "en",
+  "locales": ["ja", "de"],
+  "key_mode": "id",
+  "format": "csv",
+  "format_options": {"key_column": "keys"},
+  "files": "localization/strings.csv",
+  "glossary": "localization/glossary.csv",
+  "context": "localization/context.csv",
+  "state": "localization/l10n.state.json",
+  "work_dir": "localization/work",
+  "placeholders": ["brace", "printf"],
+  "tags": ["bbcode"],
+  "extract": [
+    {
+      "include": ["**/*.gd"],
+      "exclude": ["**/addons/**", "**/.godot/**"],
+      "lexer": "gdscript",
+      "calls": ["tr", "atr", "tr_n"],
+      "ignore_calls": ["print\\w*", "push_error", "push_warning", "assert", "get_node\\w*", "preload", "load"]
+    },
+    {
+      "_": "Controls translate their own text, so a key typed in a scene counts as used.",
+      "include": ["**/*.tscn"],
+      "exclude": ["**/addons/**", "**/.godot/**"],
+      "key_patterns": ["^(?:text|tooltip_text|placeholder_text|title) = \"([A-Z][A-Z0-9_.]+)\"$"],
+      "text_patterns": ["^(?:text|tooltip_text|placeholder_text|title) = \"((?![A-Z][A-Z0-9_.]+\"$)(?:[^\"\\\\]|\\\\.)+)\"$"],
+      "text_pattern": "\\w"
+    }
+  ]
+}

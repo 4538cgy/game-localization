@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+#. Button on the title screen
+#: src/title.c:12
+msgid "Brew a potion"
+msgstr "Uvařit lektvar"
+
+#. The place, not the verb
+#: src/map.c:30
+msgctxt "place"
+msgid "Still"
+msgstr "Palírna"
+
+#: src/bag.c:8
+#, c-format
+msgid "%d herb"
+msgid_plural "%d herbs"
+msgstr[0] "%d bylina"
+msgstr[1] "%d byliny"
+msgstr[2] ""
+
+#: src/bag.c:20
+#, fuzzy
+#| msgid "The kettle is full."
+msgid "The kettle is empty."
+msgstr "Kotlík je plný."

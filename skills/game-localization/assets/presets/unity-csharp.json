@@ -1,0 +1,30 @@
+{
+  "_": "Unity with your own string tables. Change files, locales and calls to match your project.",
+  "source_locale": "en",
+  "locales": ["ja", "de"],
+  "key_mode": "id",
+  "format": "flat-json",
+  "files": "Assets/Localization/{locale}.json",
+  "glossary": "Localization/glossary.csv",
+  "context": "Localization/context.csv",
+  "state": "Localization/l10n.state.json",
+  "work_dir": "Localization/work",
+  "placeholders": ["brace"],
+  "tags": ["angle"],
+  "extract": [
+    {
+      "_": "Code. Add every function that takes a key. For GetLocalizedString(\"Table\", \"key\") the key is argument 1.",
+      "include": ["Assets/**/*.cs"],
+      "exclude": ["**/Editor/**", "**/Tests/**", "**/Plugins/**", "**/ThirdParty/**"],
+      "lexer": "csharp",
+      "calls": ["L\\.T", "L\\.F", {"name": "GetLocalizedString", "arg": 1}],
+      "ignore_calls": ["Debug\\.\\w+", "\\w*Exception", "Header", "Tooltip", "MenuItem", "AddComponentMenu", "ContextMenu", "CreateAssetMenu", "Assert\\.\\w+", "Find", "Shader\\.Find"]
+    },
+    {
+      "_": "Text typed straight into scenes and prefabs (UGUI m_Text, TextMeshPro m_text).",
+      "include": ["Assets/**/*.unity", "Assets/**/*.prefab"],
+      "text_patterns": ["^\\s*m_[Tt]ext: \"?((?:[^\"\\\\\\n]|\\\\.)+)\"?$"],
+      "text_pattern": "\\w"
+    }
+  ]
+}

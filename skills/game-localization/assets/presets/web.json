@@ -1,0 +1,26 @@
+{
+  "_": "Web game with i18next-style JSON. Use \"placeholders\": [\"icu\"] for FormatJS or other ICU message libraries.",
+  "source_locale": "en",
+  "locales": ["ja", "de"],
+  "key_mode": "id",
+  "format": "nested-json",
+  "files": "src/locales/{locale}.json",
+  "glossary": "l10n/glossary.csv",
+  "context": "l10n/context.csv",
+  "state": "l10n/l10n.state.json",
+  "work_dir": "l10n/work",
+  "placeholders": ["double-brace"],
+  "tags": ["angle"],
+  "plural_suffixes": true,
+  "extract": [
+    {
+      "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.js", "src/**/*.jsx", "src/**/*.vue", "src/**/*.svelte"],
+      "exclude": ["**/node_modules/**", "**/*.test.*", "**/*.spec.*", "**/*.d.ts"],
+      "lexer": "javascript",
+      "calls": ["t", "i18n\\.t", "\\$t"],
+      "ignore_calls": ["console\\.\\w+", "Error", "require", "import", "querySelector\\w*", "getElementById", "addEventListener"],
+      "ignore_text": ["^[\\w-]+(?: [\\w:-]+)*$"],
+      "text_patterns": [">\\s*([^<>{}\\n]*[^\\W\\d_][^<>{}\\n]*?)\\s*<", "(?:alt|title|placeholder|aria-label)=\"([^\"{}]+)\""]
+    }
+  ]
+}

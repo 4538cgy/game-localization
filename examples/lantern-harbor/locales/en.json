@@ -1,0 +1,22 @@
+{
+  "menu.start": "Light the lamp",
+  "menu.continue": "Continue",
+  "menu.settings": "Settings",
+  "menu.wiki": "Wiki",
+  "shop.buy": "Buy",
+  "shop.price": "{cost} coins",
+  "shop.empty": "Nothing left today.\nCome back at dawn.",
+  "shop.refund_done": "{cost} coins were returned.",
+  "item.oil.name": "Ember Oil",
+  "item.oil.desc": "Burns for <b>{hours}</b> hours, even in rain.",
+  "item.lens.name": "Lens",
+  "item.bell.name": "Fog Bell",
+  "hud.ships_one": "{count} ship",
+  "hud.ships_other": "{count} ships",
+  "hud.night": "Night {n}",
+  "story.orla.hello": "You came. Good. The lamp will not wait for manners.",
+  "story.orla.storm": "Storm by midnight. Fill the Ember Oil and keep the Fog Bell ringing.",
+  "story.orla.name": "{name}, is it? I will forget that twice.",
+  "store.tagline": "Keep the light on. Bring every ship home.",
+  "legal.refund": "Refunds follow the rules of the store you bought from."
+}

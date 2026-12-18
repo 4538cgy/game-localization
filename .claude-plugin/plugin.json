@@ -1,0 +1,23 @@
+{
+  "name": "game-localization",
+  "version": "0.1.0",
+  "description": "Extract, translate, validate, merge and overflow-check game text, with a glossary, placeholders and fonts kept intact.",
+  "author": {
+    "name": "4538cgy",
+    "url": "https://github.com/4538cgy"
+  },
+  "homepage": "https://github.com/4538cgy/game-localization",
+  "repository": "https://github.com/4538cgy/game-localization",
+  "license": "MIT",
+  "keywords": [
+    "i18n",
+    "l10n",
+    "localization",
+    "translation",
+    "glossary",
+    "gamedev",
+    "unity",
+    "godot"
+  ],
+  "displayName": "Game Localization"
+}

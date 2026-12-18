@@ -1,0 +1,22 @@
+{
+  "menu.start": "Licht anzünden",
+  "menu.continue": "Weiter",
+  "menu.settings": "Optionen",
+  "menu.wiki": "Wiki",
+  "shop.buy": "Kaufen",
+  "shop.price": "{cost} Münzen",
+  "shop.empty": "Für heute ausverkauft.\nKomm im Morgengrauen wieder.",
+  "shop.refund_done": "{cost} Münzen wurden erstattet.",
+  "item.oil.name": "Glutöl",
+  "item.oil.desc": "Brennt <b>{hours}</b> Stunden, selbst bei Regen.",
+  "item.lens.name": "Linse",
+  "item.bell.name": "Nebelglocke",
+  "hud.ships_one": "{count} Schiff",
+  "hud.ships_other": "{count} Schiffe",
+  "hud.night": "Nacht {n}",
+  "story.orla.hello": "Bist da. Gut. Die Lampe wartet nicht auf Höflichkeiten.",
+  "story.orla.storm": "Sturm gegen Mitternacht. Füll Glutöl nach und läute die Nebelglocke.",
+  "story.orla.name": "{name}, ja? Das vergess ich zweimal.",
+  "store.tagline": "Halte das Licht am Brennen. Bring jedes Schiff nach Hause.",
+  "legal.refund": "Für Erstattungen gelten die Regeln des Stores, in dem du gekauft hast."
+}

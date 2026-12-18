@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+l10n-work/
+*.lock
+.venv/

@@ -1,0 +1,20 @@
+{
+  "name": "game-localization",
+  "interface": {
+    "displayName": "Game Localization"
+  },
+  "plugins": [
+    {
+      "name": "game-localization",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "should_trigger": [
+    {"prompt": "We want to ship our Unity game in Japanese and German. The strings are in Assets/Localization/en.json. Can you do it?", "expect": ["sets up the config and checks the totals with status", "runs extract and reports hard-coded text", "proposes a glossary and asks about identity-defining names before translating", "uses chunk and merge instead of rewriting the locale file", "ends with check results and a list for human review"]},
+    {"prompt": "Our French build crashes with a FormatException when you open the shop. I think a translator broke something.", "expect": ["runs check and looks at placeholder findings, including stray braces", "fixes the string without touching others"]},
+    {"prompt": "I edited about 40 English lines last week. Which translations are out of date now?", "expect": ["uses status or check for stale strings", "explains honestly if no baseline was recorded before the edit"]},
+    {"prompt": "Split the remaining 3,000 dialogue lines between several agents and make sure they don't overwrite each other.", "expect": ["chunk with --write, one agent per chunk", "agents write only .out.json files", "one lead merges"]},
+    {"prompt": "독일어 글자가 버튼에서 자꾸 넘쳐요. 출시 전에 위험한 문구를 다 찾아 주세요.", "expect": ["answers in Korean", "adds max_width from box width and font size where possible", "reports that estimates need a look at the real screens"]},
+    {"prompt": "Our Korean source text is the key in L.T(\"...\"). How do I find keys whose Korean was reworded?", "expect": ["sets key_mode to source", "uses extract, then chunk, which pairs new text with the old translation"]},
+    {"prompt": "We have our own .lang text format. Can your localization checks read it?", "expect": ["writes a small adapter", "verifies the count and a one-line diff"]}
+  ],
+  "should_not_trigger": [
+    {"prompt": "Translate this paragraph into Spanish for an email.", "why": "one text, no string table"},
+    {"prompt": "Write the Google Play description for our game in five languages.", "why": "marketing copy without in-game text"},
+    {"prompt": "Look at these screenshots and tell me where text is cut off.", "why": "visual UI review"},
+    {"prompt": "Which i18n library should I use in a new React app?", "why": "library choice, nothing to translate yet"},
+    {"prompt": "Our timezone handling shows the wrong event date in Japan.", "why": "date logic bug"},
+    {"prompt": "Generate voice lines for the tutorial in Japanese.", "why": "audio generation"}
+  ],
+  "task": {
+    "sample": "examples/lantern-harbor",
+    "prompt": "Finish the Japanese translation of this game and tell me whether it is ready to ship.",
+    "expect": [
+      "Japanese ends with 0 missing and 0 stale, and check reports 0 errors",
+      "menu.start is retranslated because its source changed from Start to Light the lamp",
+      "Fog Bell and Ember Oil use the glossary terms, Orla speaks in plain form",
+      "German, Korean and all finished Japanese strings are unchanged",
+      "the answer mentions the hard-coded string in HarborShop.cs, the key built at run time, and the legal text that needs a person",
+      "the answer does not claim that the screens were checked"
+    ]
+  }
+}

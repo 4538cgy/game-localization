@@ -1,0 +1,37 @@
+{
+  "ko": [
+    {
+      "id": "particle",
+      "pattern": "[}>](은|는|이|가|을|를|과|와|으로|로|아|야)(?=[\\s.,!?…]|$)",
+      "message": "a fixed particle follows a placeholder; the right form depends on the last letter of the value. Use a particle helper, write both forms as 은(는), or reword"
+    }
+  ],
+  "ja": [
+    {
+      "id": "halfwidth-kana",
+      "pattern": "[\\uFF66-\\uFF9D]",
+      "message": "half-width katakana; use full-width unless the font is a deliberate retro style"
+    }
+  ],
+  "zh-Hant": [
+    {
+      "id": "simplified-char",
+      "pattern": "[们这为说时对开关过还进战击给让买卖头会个]",
+      "message": "a Simplified Chinese character in Traditional Chinese text"
+    }
+  ],
+  "zh-Hans": [
+    {
+      "id": "traditional-char",
+      "pattern": "[們這為說時對開關過還進戰擊給讓買賣頭會個]",
+      "message": "a Traditional Chinese character in Simplified Chinese text"
+    }
+  ],
+  "es": [
+    {
+      "id": "opening-mark",
+      "pattern": "^[^¿]*\\?|^[^¡]*!",
+      "message": "a question or exclamation without its opening mark (¿ or ¡)"
+    }
+  ]
+}

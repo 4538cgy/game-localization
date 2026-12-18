@@ -1,0 +1,4 @@
+keys,en,fr,ko,_notes
+DIG_START,Start digging,Commencer à creuser,파기 시작,title button
+DIG_DEPTH,"Depth: {m} m, still going","Profondeur : {m} m, et ça continue","깊이 {m}m, 계속 내려간다",
+DIG_FOUND,You found [b]%s[/b]!,Tu as trouvé [b]%s[/b] !,,item name goes in %s

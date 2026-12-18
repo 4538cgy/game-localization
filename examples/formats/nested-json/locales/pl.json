@@ -1,0 +1,5 @@
+{
+  "menu": {"start": "Wypłyń"},
+  "crew": {"count": "{n, plural, one {# marynarz} other {# marynarzy}}"},
+  "tips": ["Uważaj na pływy."]
+}

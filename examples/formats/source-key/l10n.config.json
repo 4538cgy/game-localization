@@ -1,0 +1,14 @@
+{
+  "_": "The Korean source text is the key. '메뉴::' separates two meanings of the same word.",
+  "source_locale": "ko",
+  "locales": ["en"],
+  "key_mode": "source",
+  "key_context_separator": "::",
+  "format": "flat-json",
+  "files": "lang/{locale}.json",
+  "placeholders": ["brace"],
+  "extract": [
+    {"include": ["src/**/*.cs"], "lexer": "csharp", "calls": ["L\\.T", "L\\.F"], "ignore_calls": ["Debug\\.\\w+"]},
+    {"include": ["data/items.json"], "json_paths": ["items[].name", "items[].desc"]}
+  ]
+}

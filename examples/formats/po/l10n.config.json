@@ -1,0 +1,10 @@
+{
+  "_": "gettext: the msgid is the source text. The .pot template is the source table.",
+  "source_locale": "en",
+  "locales": ["cs"],
+  "key_mode": "source",
+  "format": "po",
+  "files": "po/{locale}.po",
+  "source_file": "po/game.pot",
+  "placeholders": ["brace", "printf"]
+}

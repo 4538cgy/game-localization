@@ -1,0 +1,7 @@
+{
+  "_": "A format the skill does not know, added with a small file of your own.",
+  "source_locale": "en",
+  "locales": ["it"],
+  "format": "lang_adapter.py",
+  "files": "lang/{locale}.lang"
+}

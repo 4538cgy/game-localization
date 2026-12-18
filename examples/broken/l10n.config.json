@@ -1,0 +1,33 @@
+{
+  "_": "Every mistake in here is deliberate. expected.json lists them; the tests compare.",
+  "source_locale": "en",
+  "locales": [
+    "de",
+    "ko",
+    "ja",
+    "ru"
+  ],
+  "key_mode": "id",
+  "format": "flat-json",
+  "files": "locales/{locale}.json",
+  "glossary": "glossary.csv",
+  "context": "context.csv",
+  "placeholders": [
+    "brace",
+    "printf"
+  ],
+  "tags": [
+    "angle"
+  ],
+  "structure_chars": [
+    "|"
+  ],
+  "plural_suffixes": true,
+  "fonts": {
+    "ja": {
+      "chars": [
+        "ja-atlas.txt"
+      ]
+    }
+  }
+}

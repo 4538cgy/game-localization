@@ -1,0 +1,5 @@
+{
+  "menu": {"start": "Set sail", "quit": "Drop anchor"},
+  "crew": {"count": "{n, plural, one {# sailor} other {# sailors}}"},
+  "tips": ["Watch the tide.", "Wind from {side, select, left {port} right {starboard} other {behind}}."]
+}

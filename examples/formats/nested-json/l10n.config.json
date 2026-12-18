@@ -1,0 +1,17 @@
+{
+  "_": "Web game, nested JSON, ICU messages.",
+  "source_locale": "en",
+  "locales": ["pl", "ja"],
+  "format": "nested-json",
+  "files": "locales/{locale}.json",
+  "placeholders": ["icu"],
+  "extract": [
+    {
+      "include": ["src/**/*.tsx"],
+      "lexer": "javascript",
+      "calls": ["t"],
+      "ignore_calls": ["console\\.\\w+"],
+      "text_patterns": [">\\s*([^<>{}\\n]*[^\\W\\d_][^<>{}\\n]*?)\\s*<"]
+    }
+  ]
+}

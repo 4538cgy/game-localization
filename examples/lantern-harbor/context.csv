@@ -1,0 +1,8 @@
+key,where,speaker,max_width,lines,max_chars,tags,note
+menu.*,title screen button,,9,,,,
+shop.buy,shop button under each item,,6,,,,
+shop.price,small label on the item card,,8,,,,
+hud.*,top bar,,9,,,,
+story.orla.*,dialogue box,Orla,22,3,,,
+store.tagline,app store short description,,,,80,store,hard limit of 80 characters
+legal.refund,shop footer,,40,2,,legal,meaning must not change

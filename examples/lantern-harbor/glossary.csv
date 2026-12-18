@@ -1,0 +1,11 @@
+source,locale,target,accept,avoid,status,note
+Lantern Harbor,*,Lantern Harbor,,,approved,game title; stays in English everywhere
+Ember Oil,ja,残り火の油,,エンバーオイル,approved,fuel for the lamp
+Ember Oil,ko,잔불 기름,,엠버 오일,approved,fuel for the lamp
+Ember Oil,de,Glutöl,,Ember-Öl,approved,fuel for the lamp
+Lens,ja,レンズ,,,approved,
+Lens,ko,렌즈,,,approved,
+Lens,de,Linse,Linsen,Objektiv,approved,lighthouse lens and not a camera lens
+Fog Bell|Fog Bells,ja,霧の鐘,霧鐘,,approved,
+Fog Bell|Fog Bells,ko,안개 종,,,approved,
+Fog Bell|Fog Bells,de,Nebelglocke,Nebelglocken,,draft,or Nebelhorn? ask the art team what it looks like

@@ -1,0 +1,15 @@
+{
+  "name": "game-localization",
+  "description": "A skill that extracts, translates, checks and merges game text.",
+  "owner": {
+    "name": "4538cgy",
+    "url": "https://github.com/4538cgy"
+  },
+  "plugins": [
+    {
+      "name": "game-localization",
+      "source": "./",
+      "description": "Extract, translate, validate, merge and overflow-check game text, with a glossary, placeholders and fonts kept intact."
+    }
+  ]
+}

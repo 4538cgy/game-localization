@@ -1,0 +1,14 @@
+{
+ "chunk": "ja-001",
+ "translations": {
+  "1": "灯をともす",
+  "2": "{コスト} コインを返しました。",
+  "3": "霧の鐘",
+  "4": "真夜中には嵐だ。残り火の油を足して、霧の鐘を鳴らし続けろ。",
+  "5": "{name}、だったか。二度は忘れるぞ。",
+  "6": "返金は、購入したストアの規定に従います。"
+ },
+ "notes": {
+  "5": "Read as a joke: he will forget the name twice. Please confirm the tone."
+ }
+}

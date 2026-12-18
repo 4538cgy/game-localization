@@ -1,0 +1,5 @@
+{
+  "menu": {"start": "出航", "quit": "錨を下ろす"},
+  "crew": {"count": "{n, plural, other {船員 # 人}}"},
+  "tips": ["潮に気をつけて。", "風は{side, select, left {左舷} right {右舷} other {後方}}から。"]
+}

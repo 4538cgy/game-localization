@@ -1,0 +1,16 @@
+{
+  "menu.start": "はじめる",
+  "menu.continue": "つづきから",
+  "menu.settings": "設定",
+  "menu.wiki": "ウィキ",
+  "shop.buy": "買う",
+  "shop.price": "{cost} コイン",
+  "shop.empty": "本日は売り切れです。\n夜明けにまたどうぞ。",
+  "item.oil.name": "残り火の油",
+  "item.oil.desc": "雨の中でも <b>{hours}</b> 時間燃えます。",
+  "item.lens.name": "レンズ",
+  "hud.ships_other": "船 {count} 隻",
+  "hud.night": "{n} 日目の夜",
+  "story.orla.hello": "来たか。よし。灯は挨拶を待ってくれん。",
+  "store.tagline": "灯を守れ。すべての船を港へ。"
+}

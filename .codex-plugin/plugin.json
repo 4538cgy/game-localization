@@ -1,0 +1,42 @@
+{
+  "name": "game-localization",
+  "version": "0.1.0",
+  "description": "Extract, translate, validate, merge and overflow-check game text, with a glossary, placeholders and fonts kept intact.",
+  "author": {
+    "name": "4538cgy",
+    "url": "https://github.com/4538cgy"
+  },
+  "homepage": "https://github.com/4538cgy/game-localization",
+  "repository": "https://github.com/4538cgy/game-localization",
+  "license": "MIT",
+  "keywords": [
+    "i18n",
+    "l10n",
+    "localization",
+    "translation",
+    "glossary",
+    "gamedev",
+    "unity",
+    "godot"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Game Localization",
+    "shortDescription": "Translate game text safely, at any scale",
+    "longDescription": "Extracts game text, finds hard-coded strings, splits translation into chunks with context and length limits, checks placeholders, tags, plurals, glossary, fonts and width, and merges without overwriting anyone's work. Works with JSON, CSV, PO and your own formats, for Unity, Godot, web and other engines.",
+    "developerName": "4538cgy",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/4538cgy/game-localization",
+    "defaultPrompt": [
+      "Add Japanese to this game. Set up the glossary first.",
+      "Check our translations for broken placeholders and text that will not fit.",
+      "Find hard-coded text in this project that never reaches the translators."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
