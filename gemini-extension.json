@@ -1,0 +1,5 @@
+{
+  "name": "game-localization",
+  "version": "0.1.0",
+  "description": "Extract, translate, validate, merge and overflow-check game text, with a glossary, placeholders and fonts kept intact."
+}

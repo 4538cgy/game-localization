@@ -17,7 +17,16 @@
     "glossary",
     "gamedev",
     "unity",
-    "godot"
+    "godot",
+    "translate",
+    "locale",
+    "placeholders",
+    "po",
+    "csv",
+    "agent-skills",
+    "claude-code-plugin",
+    "codex-plugin",
+    "gemini-cli-extension"
   ],
   "skills": "./skills/",
   "interface": {

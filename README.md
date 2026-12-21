@@ -23,6 +23,18 @@ Claude Code:
 /plugin install game-localization@game-localization
 ```
 
+Any agent that reads Agent Skills (Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and others):
+
+```
+npx skills add 4538cgy/game-localization
+```
+
+Gemini CLI:
+
+```
+gemini extensions install https://github.com/4538cgy/game-localization
+```
+
 Codex: add this repository as a plugin marketplace, then install `game-localization`. You can also copy `skills/game-localization` into your skills folder.
 
 Then ask, for example:
