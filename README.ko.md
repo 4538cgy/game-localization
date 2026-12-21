@@ -23,6 +23,18 @@ Claude Code:
 /plugin install game-localization@game-localization
 ```
 
+Agent Skills를 읽는 에이전트(Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot 등) 어디서나:
+
+```
+npx skills add 4538cgy/game-localization
+```
+
+Gemini CLI:
+
+```
+gemini extensions install https://github.com/4538cgy/game-localization
+```
+
 Codex에서는 이 저장소를 플러그인 마켓으로 더한 뒤 `game-localization`을 설치하세요. `skills/game-localization` 폴더를 스킬 폴더에 복사해도 됩니다.
 
 이렇게 시켜 보세요.
